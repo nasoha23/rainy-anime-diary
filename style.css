@@ -1,0 +1,71 @@
+body{
+margin:0;
+font-family:sans-serif;
+background:linear-gradient(#0f2027,#203a43,#2c5364);
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+/* Container */
+
+.container{
+position:relative;
+z-index:2;
+padding:40px;
+}
+
+/* Buttons */
+
+button{
+padding:10px 20px;
+margin:10px;
+border:none;
+border-radius:10px;
+background:#7fd6ff;
+color:black;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#ffffff;
+transform:scale(1.1);
+}
+
+/* Textarea */
+
+textarea{
+width:80%;
+height:200px;
+border-radius:10px;
+padding:10px;
+}
+
+/* Image */
+
+img{
+max-width:300px;
+margin-top:20px;
+border-radius:10px;
+}
+
+/* Pages */
+
+.page{
+display:none;
+}
+
+/* Rain */
+
+.rain{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+background:url("https://i.imgur.com/T0mBFg2.gif");
+opacity:0.3;
+z-index:1;
+}

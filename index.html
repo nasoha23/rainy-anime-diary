@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rainy Anime Diary</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="rain"></div>
+
+<div class="container">
+
+<h1>🌧 Rainy Anime Diary</h1>
+
+<div class="menu">
+<button onclick="showPage('write')">✍ Writing</button>
+<button onclick="showPage('image')">🖼 Images</button>
+<button onclick="showPage('music')">🎵 Music</button>
+</div>
+
+<div id="write" class="page">
+<h2>Write Something</h2>
+<textarea id="note"></textarea>
+<br>
+<button onclick="saveNote()">Save</button>
+</div>
+
+<div id="image" class="page">
+<h2>Image</h2>
+<input type="file" onchange="loadImage(event)">
+<br>
+<img id="preview">
+</div>
+
+<div id="music" class="page">
+<h2>Music</h2>
+<audio controls>
+<source src="music/song.mp3">
+</audio>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
